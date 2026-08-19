@@ -1,3 +1,5 @@
+
+
 WopiHost
 ========
 
@@ -21,7 +23,6 @@ Microsoft Office Web Apps Server preview MS files
 ## test wopi is correct
 `` http://localhost/WopiHost/files/test.docx `` 
 
+Put `test.docx` in the `office` directory.
+
 if response a json data, it's ok.
-
-
-
